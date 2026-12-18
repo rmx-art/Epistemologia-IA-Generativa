@@ -1,0 +1,41 @@
+﻿id,autores,anio,coleccion,herramienta_ia,metodologia_muestra,hallazgo_principal,doi
+[1],France,2024,Productividad,ChatGPT / GitHub Copilot,Revisión (n=67),Propone modelo de madurez (CMM) para adopción incremental.,10.1016/j.bushor.2024.05.009
+[2],Banh et al.,2025,Productividad,ChatGPT / GitHub Copilot,18 entrevistas / GT,Potenciadores de productividad y barreras sociotécnicas.,10.1016/j.infsof.2025.107751
+[3],Korada,2024,Productividad,GitHub Copilot / Chat,Análisis ALM,"Acelera retroalimentación, pruebas y documentación técnica.",10.47363/jaicc/2024(3)348
+[4],Basha & Rodríguez-Pérez,2025,Productividad,Copilot / ChatGPT,"~90,000 tweets BERTopic",Eficiencia frente a dudas de propiedad intelectual.,10.1016/j.infsof.2025.107804
+[5],Eshraghian et al.,2025,Productividad,GitHub Copilot,"16,130 tweets",Escepticismo inicial evoluciona hacia productividad.,10.1108/ITP-01-2023-0084
+[6],Nguyen-Duc et al.,2025,Productividad,ChatGPT / Copilot / CodeWhisperer,Grupos focales (5 meses),Define 78 preguntas abiertas en 11 áreas de IS.,10.1002/spe.70005
+[7],Baird et al.,2026,Productividad,GitHub Copilot,LinkedIn y GitHub,"Probabilidad mensual de contratación de ingenieros de software 3–5 % mayor, principalmente en puestos de entrada.",10.1111/coep.70035
+[8],Song et al.,2026,Productividad,GitHub Copilot,Telemetría OSS,"5,9 % más contribuciones de código a nivel de proyecto y 8 % más tiempo de coordinación.",10.1287/isre.2024.1361
+[9],Baralla et al.,2024,Productividad,GitHub Copilot,Experimentos Solidity,Agiliza ERC20/721; falla en lógica compleja.,10.1109/ACCESS.2024.3486365
+[10],Cirett-Galán et al.,2024,Productividad,GitHub Copilot / ChatGPT,Experimento Python (n=16),Menor tiempo de entrega (p=0.033) y más funciones.,10.1142/S0218194024500335
+[11],Kosar et al.,2024,Educación,ChatGPT,POO controlado (n=182),Sin diferencias en exámenes ajustando rúbricas.,10.3390/math12050629
+[12],Kasneci et al.,2023,Educación,Modelos Extensos de Lenguaje,Análisis pedagógico,Exige alfabetización crítica frente a sesgos.,10.1016/j.lindif.2023.102274
+[13],Meyer et al.,2023,Educación,ChatGPT / Chatbots LLM,Evaluación académica,Mejora eficiencia; requiere cautela ante sesgos.,10.1186/s13040-023-00339-9
+[14],Jošt et al.,2024,Educación,ChatGPT / Copilot,10 sem. React (n=32),Mayor dependencia reduce calificaciones finales.,10.3390/app14104115
+[15],Rahman & Watanobe,2023,Educación,ChatGPT,Jueces en línea / encuestas,Útil para pseudocódigo; debilita pensamiento crítico.,10.3390/app13095783
+[16],Chiarello et al.,2024,Educación,ChatGPT,3.8M tweets (NLP),Programación y educación lideran usos de LLM.,10.1016/j.technovation.2024.103002
+[17],Coello et al.,2024,Educación,GPT-3.5 / GPT-4 / Bard / Claude,Benchmark MBPP,GPT-4 y Claude lideran en Python básico.,10.3390/digital4010005
+[18],Jacobsen & Weber,2025,Educación,ChatGPT-4,Comparativa feedback,Prompts estructurados mejoran retroalimentación.,10.3390/ai6020035
+[19],Bernik et al.,2025,Educación,GPT-4-turbo / Claude 3 / Gemini 1.5,315 tareas Moodle,Alta correlación (r=0.91) con calificación docente.,10.3390/app151810055
+[20],Jelodar,2025,Educación,ChatGPT / LLMs,FODA y casos,Fortalece base; no sustituye práctica.,10.3390/buildings15060933
+[21],Ding et al.,2025,Calidad y Seguridad,DeepSeek-Coder / Mistral / CodeLlama,Marco CodingCare,Reduce XSS e inyección SQL en SDLC.,10.1145/3732945.3732990
+[22],Shukla et al.,2025,Calidad y Seguridad,LLMs de generación de código,"400 muestras, 40 rondas",Iteración sin control aumenta 37.6% fallos críticos.,10.1109/ISTAS65609.2025.11269659
+[23],Fu et al.,2025,Calidad y Seguridad,Copilot / CodeWhisperer / Codeium,733 bloques GitHub,29.5% Python y 24.2% JS con 43 categorías CWE.,10.1145/3716848
+[24],Improta et al.,2025,Calidad y Seguridad,Modelos DL (>4.4M funciones),Limpieza de datos,Reduce fallos de calidad de 5.85% a 2.16%.,10.1109/ICPC66645.2025.00056
+[25],Florez Muñoz et al.,2024,Calidad y Seguridad,11 herramientas IA de código,Mapeo y SonarQube,Alta variabilidad en mantenibilidad.,10.62486/latia2024104
+[26],Nehzati,2025,Calidad y Seguridad,Marco auto-reparable biomimético,"15,000 tareas",Reduce errores críticos 54% y tiempo 41%.,10.3389/frai.2025.1662220
+[27],Fernandez & Cornell,2024,Calidad y Seguridad,LLMs en cursos CS1,Propuesta curricular,Evita código 'caja negra' con verificación temprana.,10.1145/3626252.3630817
+[28],Fawzy et al.,2026,Calidad y Seguridad,Asistentes de Vibe Coding,101 fuentes (518 relatos),Prototipado veloz pero frágil sin QA.,10.1145/3786583.3786866
+[29],Wang et al.,2024,Calidad y Seguridad,Herramientas IA de generación,Entrevistas (n=17) / sondas,Confianza depende de indicadores de calidad.,10.1145/3630106.3658984
+[30],Horne,2023,Calidad y Seguridad,GitHub Copilot / LLMs,Análisis de seguridad,Riesgo de vulnerabilidades ocultas no auditadas.,10.1109/CSCE60160.2023.00396
+[31],Qian et al.,2024,Depuración y Pruebas,ChatDev (Agentes LLM),Framework multi-agente,Diálogo estructurado mejora depuración y pruebas.,10.18653/v1/2024.acl-long.810
+[32],Ardic et al.,2026,Depuración y Pruebas,ChatGPT (GPT-3.5),Pruebas unitarias (n=12),Ahorra tiempo; exige revisar calidad de tests.,10.1007/s10664-026-10898-0
+[33],Besser et al.,2026,Depuración y Pruebas,IA Generativa científica,Encuesta (n=251),33% la usa para depuración y mantenimiento.,10.12688/openreseurope.22009.1
+[34],Bahi et al.,2024,Depuración y Pruebas,IA Generativa en Agile,Análisis Agile / QA,Acelera entrega con pruebas automatizadas.,10.14569/IJACSA.2024.0150306
+[35],Saravanan et al.,2025,Depuración y Pruebas,Codex / Google Codey,Marco híbrido XAI,Hasta 45 % menos tiempo de desarrollo; no únicamente depuración.,10.22399/ijcesen.1718
+[36],Matey-Sanz et al.,2026,Depuración y Pruebas,GenAI universitaria,2 años (2024–2026),Efectiva para depurar tras entrenar en prompting.,10.1109/RITA.2026.3694480
+[37],Mallampati,2025,Depuración y Pruebas,GPT-4 / Gemini / Copilot,Análisis empresas tech,"En algunos casos, ciclos de desarrollo reducidos en más del 30 %.",10.30574/wjarr.2025.26.1.1387
+[38],Haldar et al.,2025,Depuración y Pruebas,ChatGPT 3.5 / Microsoft Copilot,Estudio de caso (2 sem.),Acelera artefactos de prueba; no reemplaza criterio.,10.1109/ACCESS.2025.3545882
+[39],Esposito et al.,2026,Depuración y Pruebas,GPT con RAG / Few-Shot,Revisión multivocal,Apoya arquitectura; carece de validación rigurosa.,10.1016/j.jss.2025.112607
+[40],Mishra,2025,Depuración y Pruebas,LLMs en SDLC,Síntesis temática,Automatiza pruebas y exige gobernanza ética.,10.55041/ijsrem54895

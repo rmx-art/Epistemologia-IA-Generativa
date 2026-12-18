@@ -1,0 +1,10 @@
+test_doi_corregido_y_original_conservado (test_analisis.TestCorpus.test_doi_corregido_y_original_conservado) ... ok
+test_ejecucion_completa (test_analisis.TestCorpus.test_ejecucion_completa) ... ok
+test_integridad (test_analisis.TestCorpus.test_integridad) ... ok
+test_rechazo_de_duplicados (test_analisis.TestCorpus.test_rechazo_de_duplicados) ... ok
+test_resultados_poster (test_analisis.TestCorpus.test_resultados_poster) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.710s
+
+OK

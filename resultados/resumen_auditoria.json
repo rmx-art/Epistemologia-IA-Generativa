@@ -1,0 +1,19 @@
+{
+  "registros": 40,
+  "periodo_observado": [
+    2023,
+    2026
+  ],
+  "registros_en_periodo_2021_2026": 40,
+  "doi_con_formato_correcto": 40,
+  "doi_duplicados": 0,
+  "id_duplicados": 0,
+  "menciones_copilot_cualquier_variante": 15,
+  "menciones_gitHub_copilot_explicitas": 9,
+  "verificacion_externa_doi": "El programa no consulta catálogos externos; véase investigaciones/indice_40_investigaciones.csv para la verificación bibliográfica independiente.",
+  "versiones": {
+    "python": "3.12.16",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8"
+  }
+}
